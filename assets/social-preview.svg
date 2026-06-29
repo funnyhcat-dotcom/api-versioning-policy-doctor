@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="70" y="70" width="1060" height="490" rx="34" fill="#111827" stroke="#6366f1" stroke-width="4"/>
+  <text x="100" y="205" fill="#e0e7ff" font-family="Arial, sans-serif" font-size="62" font-weight="700">api-versioning-policy-doctor</text>
+  <text x="120" y="292" fill="#c7d2fe" font-family="Arial, sans-serif" font-size="34">Make API versioning safe for long-term integrations.</text>
+  <text x="120" y="382" fill="#f8fafc" font-family="ui-monospace, Menlo, monospace" font-size="30">v1/v2 • breaking • sunset • migration • SDKs</text>
+  <text x="120" y="462" fill="#a5b4fc" font-family="ui-monospace, Menlo, monospace" font-size="30">npx api-versioning-policy-doctor docs/versioning.md</text>
+</svg>
